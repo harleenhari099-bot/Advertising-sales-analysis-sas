@@ -78,9 +78,11 @@ A television advertising budget of $150,000 produces an estimated sales predicti
 - Additional variables and multiple linear regression could improve predictive performance.
 
 ## Project Files
-- `Advertising_Sales_Analysis.sas` — SAS analysis code
-- `Advertising.csv` — Source dataset
-- `Advertising_Sales_Analysis_Results.pdf` — Statistical results and visualizations
+
+- [Advertising_Sales_Analysis.sas](Advertising_Sales_Analysis.sas) — SAS analysis code
+- [Advertising_Sales_Analysis_Results.pdf](Advertising_Sales_Analysis_Results.pdf) — Statistical results and visualizations
+
+The source dataset can be downloaded using the link in the Data Source section.
 
 ## Author
 **Harleen Padda**
